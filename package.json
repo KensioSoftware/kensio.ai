@@ -25,7 +25,7 @@
   "devDependencies": {
     "@semantic-release/exec": "^7.1.0",
     "oxfmt": "^0.84.0",
-    "semantic-release": "^25.0.9"
+    "semantic-release": "^26.0.1"
   },
   "engines": {
     "node": ">=22.14"
