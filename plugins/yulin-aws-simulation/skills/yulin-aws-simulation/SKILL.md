@@ -3,7 +3,7 @@ name: yulin-aws-simulation
 description: Test AWS code with the @kensio/yulin in-process AWS simulator. Points to the current Yulin docs, and covers sharing one simulation across a suite, deploying CDK-synthesized templates, intercepting SDK clients, running real Lambda handlers, sending HTTP requests, controlling time and handling unsupported features. Use when writing or reviewing tests that touch AWS, replacing SDK stubs, testing CDK stacks, simplifying Yulin test setup, or diagnosing something Yulin skips or refuses.
 license: Apache-2.0
 metadata:
-  version: "1.18.1"
+  version: "1.20.0"
 ---
 
 # Testing with Yulin
